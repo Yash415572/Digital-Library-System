@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "/static/css/main.fc5cb11c.css",
+    "main.js": "/static/js/main.047a7f53.js",
+    "static/media/t3.jpg": "/static/media/t3.6f74066bb25308169c7c.jpg",
+    "static/media/y4.jpg": "/static/media/y4.87a6e76580235856cae8.jpg",
+    "static/media/FatLoss.jpg": "/static/media/FatLoss.9c2b6e9981caa13e95bb.jpg",
+    "static/media/Postnatal.jpg": "/static/media/Postnatal.9177e7c91d460a205c46.jpg",
+    "static/media/WeekendSpecial.jpg": "/static/media/WeekendSpecial.0a805bd13ff6c12aaaba.jpg",
+    "static/media/y21.jpg": "/static/media/y21.3dcda46c29684a7917b5.jpg",
+    "static/media/LatestNews.jpg": "/static/media/LatestNews.41782f16769c89a5aa7d.jpg",
+    "static/media/BaliClient.jpg": "/static/media/BaliClient.43d92adc2e08a79fd299.jpg",
+    "static/media/MorningYoga.jpg": "/static/media/MorningYoga.bcb17507b51bdc5b0dcf.jpg",
+    "static/media/y2.jpg": "/static/media/y2.392055a8d40b6eed1714.jpg",
+    "static/media/Medical.jpg": "/static/media/Medical.ae69c1f2ee4ecb77ac64.jpg",
+    "static/media/Slider2.jpg": "/static/media/Slider2.0b9a693550a6b5049029.jpg",
+    "static/media/Intro.jpg": "/static/media/Intro.3219086f978060755fa1.jpg",
+    "static/media/Acomandation.jpg": "/static/media/Acomandation.21a6685b56d41ae5e43b.jpg",
+    "static/media/Slider3.jpg": "/static/media/Slider3.41859bf4a9f193e61c88.jpg",
+    "static/media/y20.jpg": "/static/media/y20.41859bf4a9f193e61c88.jpg",
+    "static/media/t1.jpg": "/static/media/t1.ca85a27df72b11eb25f8.jpg",
+    "static/media/OneToOne.jpg": "/static/media/OneToOne.e4a68ae3c07c308f6dd1.jpg",
+    "static/media/t2.jpg": "/static/media/t2.2dd75c228d2778fb78d7.jpg",
+    "static/media/AshtangaVinyasa.jpg": "/static/media/AshtangaVinyasa.3c03e0e78cd2fe15a008.jpg",
+    "static/media/y5.jpg": "/static/media/y5.3c7dec8dd17c2e15a56a.jpg",
+    "static/media/BaliBanner.jpg": "/static/media/BaliBanner.4d4d23086f4fca1bfdb2.jpg",
+    "static/media/y10.jpg": "/static/media/y10.383208dde87603279931.jpg",
+    "static/media/Acco.jpg": "/static/media/Acco.583f75c5c5e0235df55e.jpg",
+    "static/media/Vegiterian.jpg": "/static/media/Vegiterian.7e4f8f5a3ba3b6056b35.jpg",
+    "static/media/Contact.jpg": "/static/media/Contact.c953356b1f387d45982f.jpg",
+    "static/media/Capture.png": "/static/media/Capture.2b5f8865a0186de95c96.png",
+    "index.html": "/index.html",
+    "main.fc5cb11c.css.map": "/static/css/main.fc5cb11c.css.map",
+    "main.047a7f53.js.map": "/static/js/main.047a7f53.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fc5cb11c.css",
+    "static/js/main.047a7f53.js"
+  ]
+}

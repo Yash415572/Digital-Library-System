@@ -1,0 +1,113 @@
+/* Container */
+.bnf-wrap {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 24px 22px 28px;
+  background: #fff;
+  border: 1px solid #e7e7e7;
+  border-radius: 8px;
+  box-shadow: 0 2px 14px rgba(0,0,0,.04);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.bnf-title {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.bnf-sub {
+  margin: 0 0 18px;
+  color: #666;
+  font-size: 13px;
+}
+
+/* Toast */
+.bnf-toast {
+  background: #f0fff4;
+  border: 1px solid #a7f3d0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+/* Form */
+.bnf-form {
+  display: grid;
+  gap: 14px;
+}
+
+.bnf-field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.req { color: #cc1f1a; }
+
+.bnf-field input,
+.bnf-field select,
+.bnf-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  transition: border-color .15s ease;
+}
+
+.bnf-field input:focus,
+.bnf-field select:focus,
+.bnf-field textarea:focus {
+  border-color: #6b46c1;
+  box-shadow: 0 0 0 3px rgba(107,70,193,.12);
+}
+
+/* Inline error (mimics red border + help text) */
+.bnf-field [aria-invalid="true"],
+.bnf-field input[aria-invalid="true"],
+.bnf-field select[aria-invalid="true"],
+.bnf-field textarea[aria-invalid="true"] {
+  border-color: #e11d48;
+}
+
+.bnf-error {
+  margin: 6px 2px 0;
+  font-size: 12px;
+  color: #e11d48;
+}
+
+/* 2-col grids for name/phone */
+.bnf-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.bnf-top-pad { padding-top: 22px; }
+
+@media (max-width: 640px) {
+  .bnf-grid-2 { grid-template-columns: 1fr; }
+  .bnf-top-pad { padding-top: 0; }
+}
+
+/* Submit */
+.bnf-actions { margin-top: 8px; }
+
+.bnf-btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #6b46c1;
+  color: #fff;
+}
+
+.bnf-btn:hover { filter: brightness(1.05); }
+.bnf-btn:active { transform: translateY(1px); }
